@@ -28,7 +28,7 @@ samples/                      예시 규칙 파일 셋 · 스키마 · 생성물
 samples/more/                 예시 규칙 더 (CLL0004~0012 — 할당 · Unity 성능 9종, init은 넣지 않음, 필요한 것만 규칙 폴더에 복사)
 ```
 
-분석기 코드를 바꿨으면 `tools/Build-UnityPackage.ps1`을 돌려 패키지 DLL을 갱신한다.
+분석기 코드를 바꿨으면 `tools/Build-UnityPackage.ps1`을 돌려 패키지 DLL을 갱신하고 소스와 같이 커밋한다. 그 옆 `.meta`(라벨 `RoslynAnalyzer` · 모든 플랫폼 끔)는 Unity가 만든 것을 그대로 둔다.
 
 ## 규칙 파일 (*.hblint.json)
 
@@ -244,7 +244,7 @@ CLL9001 · CLL9002는 위치 없는 진단이라 Unity 콘솔에 보이지 않�
 1. `Packages/manifest.json`의 `dependencies`에 한 줄 넣는다 (Package Manager > `+` > *Install package from git URL…*에 URL만 넣어도 된다):
 
    ```json
-   "com.hb.lint": "https://github.com/MoewMeowH/CustomUnityToolsCSharp.git?path=HB_Lint/unity/com.hb.lint"
+   "com.hb.lint": "https://github.com/MoewMeowH/HB_Lint.git?path=unity/com.hb.lint"
    ```
 
    특정 커밋에 고정하려면 URL 끝에 `#<커밋 해시>`를 붙인다.

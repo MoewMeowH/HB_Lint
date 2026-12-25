@@ -1,3 +1,26 @@
+# IDE · 사용자 설정
+.idea/
+.vs/
+*.user
+*.suo
+
+# 빌드 산출물 (패키지에 넣는 분석기 dll은 unity/com.hb.lint/Analyzers/에 있어 커밋된다)
+bin/
+obj/
+
 # 그래프 편집 앱 웹 UI — npm 패키지 · 빌드 결과 (tools/Run-App.ps1이 만든다)
-src/HBLint.App/web/node_modules/
+node_modules/
 src/HBLint.App/wwwroot/
+
+# 작업 기록 (계획서 · 작업 로그)과 리뷰 임시 폴더는 로컬에만
+docs/
+review_tmp/
+subagent_in/
+
+# Claude Code 규칙 사본 · 이 PC의 설정
+/CLAUDE.md
+/AGENTS.md
+/REVIEW_GUIDELINES.md
+/MISTAKES.md
+/.claude/
+/.mcp.json

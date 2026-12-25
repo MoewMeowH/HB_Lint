@@ -236,7 +236,7 @@ public class SidecarTests
         using var dir = new TempDir();
         FakeUnity.Project(dir, Game);
         var csproj = Path.Combine(dir.Path, "Assembly-CSharp.csproj");
-        File.WriteAllText(csproj, File.ReadAllText(csproj)
+        File.WriteAllText(csproj, File.ReadAllText(csproj).ReplaceLineEndings("\n")
             .Replace("<ItemGroup>\n    <Compile", "<ItemGroup>\n    <Compile Include=\"\\\\unreachable.invalid\\s\\x.cs\" />\n    <Compile")
             .Replace("</Project>", "  <ItemGroup><Reference Include=\"X\"><HintPath>\\\\unreachable.invalid\\s\\a.dll</HintPath></Reference></ItemGroup>\n</Project>"));
 
